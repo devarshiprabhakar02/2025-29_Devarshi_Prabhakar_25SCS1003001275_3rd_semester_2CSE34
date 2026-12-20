@@ -9,7 +9,7 @@
 
 A six-week, simulation-based internship focused on medical research, clinical documentation, regulatory-style writing, scientific literature synthesis, document quality assurance, and professional medical communication.
 
-> **Important:** The activities and examples in this repository are training simulations and reusable frameworks. They should not be interpreted as real clinical-trial results, actual patient data, or regulatory submissions.
+
 
 ---
 
